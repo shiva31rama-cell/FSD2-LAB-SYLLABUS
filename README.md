@@ -70,3 +70,7 @@ black tools/generate_materials.py
 ```
 
 Generated React `dist` bundles and generated PDF/PPT materials are intentionally excluded from source formatting.
+
+## Project and viva walkthrough
+
+For a plain-language map of the syllabus, experiment workflow, technology roles, viva questions and interview demonstration sequence, see [INTERVIEW_AND_VIVA_GUIDE.md](INTERVIEW_AND_VIVA_GUIDE.md).
