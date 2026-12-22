@@ -10,3 +10,5 @@ package-lock.json
 # Ignore the build lockfile; dependency versions are managed through npm install.
 # Generated material index is a link catalogue; preserve its curated presentation.
 MATERIALS_INDEX.md
+# Long-form viva guide is intentionally hand-curated rather than formatter-reflowed.
+INTERVIEW_AND_VIVA_GUIDE.md
