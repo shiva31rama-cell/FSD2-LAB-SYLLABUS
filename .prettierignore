@@ -8,3 +8,5 @@ package-lock.json
 # Workflow files are maintained separately to avoid bot push restrictions.
 .github/workflows/**
 # Ignore the build lockfile; dependency versions are managed through npm install.
+# Generated material index is a link catalogue; preserve its curated presentation.
+MATERIALS_INDEX.md

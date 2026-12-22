@@ -58,28 +58,28 @@ Check the package manifest for the current exact command names; do not assume ev
 
 ## 6. Viva questions
 
-**What is middleware in Express?**  
+### What is middleware in Express?
 Middleware is a function that can inspect or modify the request/response flow and either finish the response or pass control to the next middleware.
 
-**What is the difference between GET and POST?**  
+### What is the difference between GET and POST?
 GET is generally used to retrieve a resource; POST submits data or requests creation/processing. Real APIs should also use appropriate status codes and validation.
 
-**What is a session?**  
+### What is a session?
 A server-managed state associated with a client, usually referenced through a cookie. Session storage and cookie security settings matter.
 
-**What is the difference between props and state in React?**  
+### What is the difference between props and state in React?
 Props are values passed into a component by its parent; state is component-managed data that can change and trigger rendering.
 
-**Why use React Router?**  
+### Why use React Router?
 It maps URL paths to UI views in a single-page application.
 
-**What is Mongoose?**  
+### What is Mongoose?
 A Node.js library that provides schemas, models, validation and query helpers for MongoDB.
 
-**What is the difference between a MongoDB database and collection?**  
+### What is the difference between a MongoDB database and collection?
 A database contains collections; collections contain documents.
 
-**Why use an index?**  
+### Why use an index?
 An index helps MongoDB find matching records more efficiently for supported query patterns, at the cost of additional storage and write work.
 
 ## 7. How to demonstrate during an interview
